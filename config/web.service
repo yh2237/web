@@ -5,20 +5,20 @@ Wants=network-online.target
 
 [Service]
 Type=simple
-User=yh-web
-Group=yh-web
-WorkingDirectory=/srv/yh-web
-ExecStart=/usr/local/bin/frankenphp run --config /srv/yh-web/Caddyfile
+User=svc-web
+Group=svc-web
+WorkingDirectory=/opt/web
+ExecStart=/usr/local/bin/frankenphp run --config /opt/web/Caddyfile
 
 Environment=PORT=18080
-Environment=LISTEN_HOST=127.0.0.1
-Environment=SITE_ROOT=/srv/yh-web
-Environment=EDITOR_CACHE_DIR=/var/cache/yh-web
-Environment=XDG_DATA_HOME=/var/lib/yh-web
-Environment=XDG_CONFIG_HOME=/var/lib/yh-web/config
+Environment=LISTEN_HOST=0.0.0.0
+Environment=SITE_ROOT=/opt/web
+Environment=EDITOR_CACHE_DIR=/var/lib/web/cache
+Environment=XDG_DATA_HOME=/var/lib/web
+Environment=XDG_CONFIG_HOME=/var/lib/web/config
 
-CacheDirectory=yh-web
-StateDirectory=yh-web
+StateDirectory=web
+ReadWritePaths=/var/lib/web
 
 Restart=on-failure
 RestartSec=3
