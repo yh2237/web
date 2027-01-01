@@ -11,6 +11,7 @@ WorkingDirectory=/opt/web
 ExecStart=/usr/local/bin/frankenphp run --config /opt/web/Caddyfile
 
 Environment=PORT=18080
+Environment=UTAUTTS_PORT=18081
 Environment=LISTEN_HOST=0.0.0.0
 Environment=SITE_ROOT=/opt/web
 Environment=EDITOR_CACHE_DIR=/var/lib/web/cache

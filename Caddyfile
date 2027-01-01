@@ -30,6 +30,10 @@
 		}
 	}
 
+	handle /healthz {
+		respond "ok" 200
+	}
+
 	@shared {
 		not path */ *.php
 		file {
@@ -60,22 +64,12 @@
 	}
 }
 
-http://yh.contact:{$PORT:18080}, http://yh.localhost:{$PORT:18080} {
+http://:{$PORT:18080} {
 	root * {$SITE_ROOT:.}/yh.contact/public
 	import site_common
 }
 
-http://utautts.yh.contact:{$PORT:18080}, http://utautts.localhost:{$PORT:18080} {
+http://:{$UTAUTTS_PORT:18081} {
 	root * {$SITE_ROOT:.}/utautts.yh.contact/public
 	import site_common
-}
-
-http://:{$PORT:18080} {
-	bind {$LISTEN_HOST:localhost}
-	handle /healthz {
-		respond "ok" 200
-	}
-	handle {
-		respond 404
-	}
 }
