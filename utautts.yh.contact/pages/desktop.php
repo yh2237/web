@@ -1,7 +1,7 @@
       <section class="grid">
         <article class="panel" id="about">
           <h2>About</h2>
-          <p>文章をカードに入力して読み上げます。カードごとに音源や言語を選び、グラフで抑揚と発音の長さを調整できます。日本語・英語・中国語・スペイン語・ポルトガル語に対応しています。</p>
+          <p>文章をカードに入力して読み上げます。カードごとに音源や言語を選び、グラフで抑揚と発音の長さを調整できます。日本語・英語・中国語・スペイン語・ポルトガル語・韓国語に対応していて、音源とは別の言語も読み上げられます。</p>
           <p>GUIに加え、コマンドラインから使うCLIと、ほかのアプリから呼び出すHTTP Serverを同梱しています。</p>
           <p><a href="/#downloads" class="action-link">ダウンロード</a></p>
         </article>
@@ -15,7 +15,7 @@
           <pre><code>xattr -rc "utautts.app" tools runtime
 open "utautts.app"</code></pre>
           <h3>Linux x64</h3>
-          <p>Qt 6.5以降と日本語フォントが必要です。<a href="https://github.com/yh2237/UtauTTS/blob/main/docs/installation.md" target="_blank" rel="noopener noreferrer">ディストリビューションごとの準備</a>を確認し、展開したフォルダで実行します。</p>
+          <p>glibc 2.38以降が必要です。展開したフォルダで次を実行してください。ライブラリが足りない場合は<a href="https://github.com/yh2237/UtauTTS/blob/main/docs/installation.md" target="_blank" rel="noopener noreferrer">インストール手順</a>を確認してください。</p>
           <pre><code>chmod +x utautts tools/*
 ./utautts</code></pre>
         </article>

@@ -13,7 +13,7 @@
         </article>
         <article class="panel" id="caution">
           <h2>Caution</h2>
-          <p>UtauTTSのソースコードはMITライセンスの下で提供されています。</p>
+          <p>UtauTTSのソースコードはMITライセンス、Web版はGPLv3の下で提供されています。</p>
           <p><strong>UtauTTSを使用する前に、各ボイスバンクの利用規約を確認してください。UtauTTSはボイスバンクの利用で生じた問題について責任を負いません。</strong></p>
         </article>
         <article class="panel" id="downloads">
@@ -27,7 +27,7 @@
           <p>起動手順は<a href="/desktop#install">デスクトップ版</a>にあります。Server版は<a href="https://github.com/yh2237/UtauTTS/releases" target="_blank" rel="noopener noreferrer">GitHub Releases</a>からダウンロードしてください。</p>
           <h3>Web</h3>
           <p><a href="/editor/" class="action-link">Web版エディタを開く</a></p>
-          <p>Chrome・Edge対応ですが、普通に他のブラウザでも動くと思います。初回はエンジンや辞書など、100MB以上のデータを読み込むので通信環境に気を付けてください。<br>使い方等は<a href="/web">動作環境と使い方</a>を確認してください。</p>
+          <p>Chrome・Edge対応ですが、普通に他のブラウザでも動くと思います。初回はエンジンや辞書など、約170MBのデータを読み込むので通信環境に気を付けてください。<br>使い方等は<a href="/web">動作環境と使い方</a>を確認してください。</p>
         </article>
       </section>
       <hr>
