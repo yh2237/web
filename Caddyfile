@@ -1,0 +1,71 @@
+{
+	auto_https off
+	admin off
+	frankenphp {
+		php_ini display_errors Off
+		php_ini display_startup_errors Off
+		php_ini log_errors On
+		php_ini expose_php Off
+	}
+}
+
+(site_common) {
+	bind {$LISTEN_HOST:localhost}
+	encode zstd gzip
+	request_header -X-Internal-Error-Status
+	header {
+		-X-Powered-By
+		?X-Content-Type-Options nosniff
+		?Referrer-Policy strict-origin-when-cross-origin
+	}
+
+	handle_errors {
+		@renderable expression `{http.error.status_code} in [403, 404, 500]`
+		handle @renderable {
+			route {
+				request_header X-Internal-Error-Status {http.error.status_code}
+				rewrite * /index.php
+				php
+			}
+		}
+	}
+
+	@shared {
+		not path */ *.php
+		file {
+			root {$SITE_ROOT:.}/shared/public
+			try_files {path}
+		}
+	}
+	handle @shared {
+		root * {$SITE_ROOT:.}/shared/public
+		file_server
+	}
+
+	@static {
+		not path */ *.php
+		file {
+			try_files {path}
+		}
+	}
+	handle @static {
+		file_server
+	}
+
+	handle {
+		route {
+			rewrite * /index.php
+			php
+		}
+	}
+}
+
+http://yh.contact:{$PORT:18080}, http://yh.localhost:{$PORT:18080} {
+	root * {$SITE_ROOT:.}/yh.contact/public
+	import site_common
+}
+
+http://utautts.yh.contact:{$PORT:18080}, http://utautts.localhost:{$PORT:18080} {
+	root * {$SITE_ROOT:.}/utautts.yh.contact/public
+	import site_common
+}

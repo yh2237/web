@@ -1,0 +1,14 @@
+      <section class="grid">
+        <article class="panel">
+          <h2>Contact</h2>
+          <p>お問い合わせは以下のEmailかDMまでお願いいたします。</p>
+          <p>多分DiscordかTwitterが一番早いです。</p>
+          <ul class="plain-list">
+            <li><i class="fas fa-envelope"></i>Email：<a href="mailto:hi@yh.contact">hi@yh.contact</a></li>
+            <li><i class="iconify" data-icon="simple-icons:twitter"></i>Twitter：<a href="https://x.com/2237yh" target="_blank" rel="noopener noreferrer">@2237yh</a></li>
+            <li><i class="iconify" data-icon="simple-icons:discord"></i>Discord：yh2237</li>
+          </ul>
+          <p><a href="/" class="text-link">トップに戻る</a></p>
+        </article>
+      </section>
+      <hr>

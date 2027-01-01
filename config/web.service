@@ -1,0 +1,37 @@
+[Unit]
+Description=yh.contact and utautts.yh.contact (FrankenPHP)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=yh-web
+Group=yh-web
+WorkingDirectory=/srv/yh-web
+ExecStart=/usr/local/bin/frankenphp run --config /srv/yh-web/Caddyfile
+
+Environment=PORT=18080
+Environment=LISTEN_HOST=127.0.0.1
+Environment=SITE_ROOT=/srv/yh-web
+Environment=EDITOR_CACHE_DIR=/var/cache/yh-web
+Environment=XDG_DATA_HOME=/var/lib/yh-web
+Environment=XDG_CONFIG_HOME=/var/lib/yh-web/config
+
+CacheDirectory=yh-web
+StateDirectory=yh-web
+
+Restart=on-failure
+RestartSec=3
+
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+RestrictNamespaces=yes
+LockPersonality=yes
+
+[Install]
+WantedBy=multi-user.target

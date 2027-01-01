@@ -1,0 +1,11 @@
+      <section class="grid">
+        <article class="panel">
+          <h2>Projects</h2>
+          <ul class="bullet-list">
+            <li>UtauTTS：<a href="https://github.com/yh2237/UtauTTS" target="_blank" rel="noopener noreferrer">https://github.com/yh2237/UtauTTS</a></li>
+            <li>足立データベース：<a href="https://adachidb.net" target="_blank" rel="noopener noreferrer">https://adachidb.net</a></li>
+            <li>足立レイ読み上げBot：<a href="https://bot.adachidb.net" target="_blank" rel="noopener noreferrer">https://bot.adachidb.net</a></li>
+          </ul>
+        </article>
+      </section>
+      <hr>

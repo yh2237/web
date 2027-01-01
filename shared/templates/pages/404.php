@@ -1,0 +1,10 @@
+      <section class="grid">
+        <article class="panel">
+          <h2>404 Not Found</h2>
+          <p>お探しのページは削除されたか、URLが間違っている可能性があります。</p>
+          <p>とりあえず私が書いた足立でも見て落ち着いてください</p>
+          <p><img src="/img/zumo_nui.jpg" alt="私が書いた足立" width="70%" style="max-width:420px;height:auto"></p>
+          <p><a href="/" class="text-link">トップに戻る</a></p>
+        </article>
+      </section>
+      <hr>
