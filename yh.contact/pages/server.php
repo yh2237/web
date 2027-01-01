@@ -1,7 +1,6 @@
       <section class="grid">
         <article class="panel">
           <h2>About Server</h2>
-          <p>最近Nginxでの自前ホストをやめてCloudflare Pagesに移行した。</p>
           <h3>メインサーバー</h3>
           <ul class="plain-list">
             <li><i class="fas fa-microchip"></i>CPU：Xeon E5-2690 V3 / 12 cores, 24 threads</li>
